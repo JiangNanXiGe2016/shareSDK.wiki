@@ -1,1 +1,1 @@
-cdcdcd
+Share-sdk为集成微信技术体系的api调用demo
